@@ -1,4 +1,4 @@
-# HELLO. WHAT A LOVELY DAY
+HELLO. WHAT A LOVELY DAY
 
 ## File mangling
 
