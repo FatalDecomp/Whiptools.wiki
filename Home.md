@@ -10,7 +10,7 @@
 
 Partial implementation: 0x00 to 0x3F (read bytes from input) and 0x60 to 0x6F (clone last byte in output).
 
-Although using this function to mangle files and then unmangling them should produce a perfect copy of the original, the mangled files crash retail versions of Whiplash for some reason.
+Although using this function to mangle files and then unmangling them should produce a perfect copy of the original, the mangled files crash retail versions of Fatal Racing/Whiplash for some reason.
 
 # File formats
 
