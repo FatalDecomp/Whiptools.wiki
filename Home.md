@@ -1,16 +1,8 @@
 **HELLO. WHAT A LOVELY DAY**
 
-# File mangling
-
-## Unmangling algorithm
+# File unmangling
 
 "RLE algorithm on steroids" adapted from [this implementation](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core).
-
-## Mangling algorithm (beta)
-
-Partial implementation: 0x00 to 0x3F (read bytes from input) and 0x60 to 0x6F (clone last byte in output).
-
-Although using this function to mangle files and then unmangling them should produce a perfect copy of the original, the mangled files crash retail versions of Fatal Racing/Whiplash for some reason.
 
 # File formats
 
@@ -44,16 +36,16 @@ Plaintext files containing length, geometry, signs, stunts, textures and race in
 Track file resources:
 
 * [Detailed specification of track file structure](https://wiki.get-good.net/index.php?title=Modding_Whiplash/Fatal_Racing#TRK_file_structure)
-* [Track editor](https://github.com/Zizin13/Roller) by [@Zizin13](https://github.com/Zizin13/)
+* [Track editor](https://github.com/Zizin13/RollerTrackEditor) by [@Zizin13](https://github.com/Zizin13/)
 
 ## MIDI files (.HMP)
 
 HMP MIDI format, 31st January 1995 revision. Files start with `HMIMIDIP013195`.
 
-## Wave files (.RAW, .KC)
+## Wave files (.RAW) and cheat audio (.KC)
 
 11025 Hz 8 bit mono PCM.
 
-**.KC files** are activated by the TOPTUNES cheat and have some additional obfuscation. The exact algorithm is currently unknown but `Abs(sample[i] - sample[i - offset])` with `offset` set to 0x180 or 0x480 can produce some vaguely discernable audio (with a lot of static).
+**.KC files** are activated by the TOPTUNES cheat and have additional obfuscation. The decoding algorithm is a bytewise XOR against a Fibonacci-like sequence defined by the initial constants 0x96 and 0x73 (so the first byte is XORed against 0x09, then second byte against 0x7C and so on).
 
-KC _might_ stand for Kevin Crossley, Fatal Racing/Whiplash's track designer.
+KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
