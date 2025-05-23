@@ -10,7 +10,7 @@
 
 Raw bitmaps. Each byte represents a pixel and specifies the position in the palette to be used (0-255).
 
-* **Full screen graphics** (e.g. `WINNER.BM`): 640 x 480 pixels
+* **Full screen graphics** (e.g. `WINNER.BM`): 640 x 400 pixels
 * **Car textures** (`XAUTO.BM` for normal, `YAUTO.BM` for advanced etc.): 64 x 3456 pixels (54 squares of 64 x 64)
 * **Track textures** (`TRACK1.DRH` etc.): 64 pixels wide, varying heights
 * `GENTEX.DRH` contains the start lights, fire, smoke and **FATALITY** sprites.
