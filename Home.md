@@ -46,6 +46,6 @@ HMP MIDI format, 31st January 1995 revision. Files start with `HMIMIDIP013195`.
 
 11025 Hz 8 bit mono PCM.
 
-**.KC files** are activated by the TOPTUNES cheat and have additional obfuscation. The decoding algorithm is a bytewise XOR against a Fibonacci-like sequence defined by the initial constants 0x96 and 0x73 (so the first byte is XORed against 0x09, then second byte against 0x7C and so on).
+**.KC files** are activated by the TOPTUNES cheat and have additional obfuscation. The decoding algorithm is a bytewise XOR against a Fibonacci-like sequence defined by the initial constants 0x73 and 0x96 (so the first few bytes are XORed against 0x09, 0x9F, 0xA8 and so on).
 
 KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
