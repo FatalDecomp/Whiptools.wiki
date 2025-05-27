@@ -6,7 +6,11 @@
 
 # File decoding
 
-Encoding is applied to `FATAL.INI` (configuration file), `PASSWORD.INI` (cheat names) and **.KC files** (cheat audio activated by TOPTUNES). To decode these, apply a bitwise XOR against the Fibonacci-like sequence $a_n = a_{n-1} + a_{n-2}$ with the first byte XORed against $a_2$, defined by following initial constants:
+Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL.INI` (configuration file) and `PASSWORD.INI` (cheat names). To decode these, apply a bitwise XOR against the Fibonacci-like sequence $a_n = a_{n-1} + a_{n-2}$ with the first byte XORed against $a_2$, defined by following initial constants:
+
+* .KC files: $a_0 = 115$, $a_1 = 150$
+
+  Note .KC files must be unmangled first, then decoded.
 
 * `FATAL.INI`: $a_0 = 77$, $a_1 = 101$
 
@@ -16,10 +20,6 @@ Encoding is applied to `FATAL.INI` (configuration file), `PASSWORD.INI` (cheat n
 
   * **PROCESS**: changes to **TYPE B** when entered. Currently unclear what this does
   * **CLONES**: does not change when entered. Perhaps unused.
-
-* .KC files: $a_0 = 115$, $a_1 = 150$
-
-  Note .KC files must be unmangled first, then decoded.
 
 # File formats
 
