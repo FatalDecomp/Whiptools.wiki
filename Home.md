@@ -2,7 +2,24 @@
 
 # File unmangling
 
-"RLE algorithm on steroids" adapted from [this implementation](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core).
+"RLE algorithm on steroids" adapted from [this implementation](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core). Files are mangled in the release versions of Fatal Racing and Whiplash but not in the Fatal Racing beta.
+
+# File decoding
+
+Encoding is applied to `FATAL.INI` (configuration file), `PASSWORD.INI` (cheat names) and **.KC files** (cheat audio activated by TOPTUNES). To decode these, apply a bitwise XOR against the Fibonacci-like sequence $a_n = a_{n-1} + a_{n-2}$ with the first byte XORed against $a_2$, defined by following initial constants:
+
+* `FATAL.INI`: $a_0 = 77$, $a_1 = 101$
+
+* `PASSWORD.INI`: $a_0 = 23$, $a_1 = 37$
+
+  By decoding `PASSWORD.INI` in the Whiplash version of the game (not Fatal Racing) we can find two "undocumented" cheat names:
+
+  * **PROCESS**: changes to **TYPE B** when entered. Currently unclear what this does
+  * **CLONES**: does not change when entered. Perhaps unused.
+
+* .KC files: $a_0 = 115$, $a_1 = 150$
+
+  Note .KC files must be unmangled first, then decoded.
 
 # File formats
 
@@ -42,10 +59,8 @@ Track file resources:
 
 HMP MIDI format, 31st January 1995 revision. Files start with `HMIMIDIP013195`.
 
-## Wave files (.RAW) and cheat audio (.KC)
+## Wave files (.RAW/.RFR/.RGE and decoded .KC)
 
-11025 Hz 8 bit mono PCM.
-
-**.KC files** are activated by the TOPTUNES cheat and have additional obfuscation. The decoding algorithm is a bytewise XOR against a Fibonacci-like sequence defined by the initial constants 0x73 and 0x96 (so the first few bytes are XORed against 0x09, 0x9F, 0xA8 and so on).
+11025 Hz 8 bit mono PCM. French (.RFR) and German (.RGE) audio files are included in the Fatal Racing version of the game alongside English audio (.RAW).
 
 KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
