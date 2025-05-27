@@ -61,6 +61,8 @@ HMP MIDI format, 31st January 1995 revision. Files start with `HMIMIDIP013195`.
 
 ## Wave files (.RAW/.RFR/.RGE and decoded .KC)
 
-11025 Hz 8 bit mono PCM. French (.RFR) and German (.RGE) audio files are included in the Fatal Racing version of the game alongside English audio (.RAW).
+11025 Hz 8 bit mono PCM.
+
+French (.RFR) and German (.RGE) audio files are included in the Fatal Racing version of the game alongside English audio (.RAW).
 
 KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
