@@ -16,7 +16,7 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
 * `PASSWORD.INI`: $a_0 = 23$, $a_1 = 37$
 
-  By decoding `PASSWORD.INI` in the Whiplash version of the game (not Fatal Racing) we can find two "undocumented" cheat names:
+  By decoding `PASSWORD.INI` in the Whiplash version of the game (not Fatal Racing) we can find two undocumented cheat names:
 
   * **PROCESS**: changes to **TYPE B** when entered. Currently unclear what this does
   * **CLONES**: does not change when entered. Perhaps unused.
