@@ -21,6 +21,8 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
   * **PROCESS**: changes to **TYPE B** when entered. Currently unclear what this does
   * **CLONES**: does not change when entered. Perhaps unused.
 
+`frontend.c` also calls this function with $a_0 = 43$ and $a_1 = 87$ but it isn't completely clear what this is used for (maybe something to do with the resulting cheat names when entered?).
+
 # File formats
 
 ## Bitmap files (.BM, .DRH)
