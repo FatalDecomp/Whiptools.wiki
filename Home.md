@@ -21,7 +21,7 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
   * **PROCESS**: used for floating-point error debugging and changes to **TYPE A** or **TYPE B** when entered
   * **CLONES**: not implemented.
 
-`frontend.c` also calls this function with $a_0 = 43$ and $a_1 = 87$ to process the list of cheat names.
+`frontend.c` also calls this function with $a_0 = 43$ and $a_1 = 87$ to decode/re-encode the list of cheat names.
 
 # File formats
 
