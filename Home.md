@@ -18,7 +18,7 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
   By decoding `PASSWORD.INI` in the Whiplash version of the game (not Fatal Racing) we can find two undocumented cheat names:
 
-  * **PROCESS**: changes to **TYPE B** when entered.
+  * **PROCESS**: changes to **TYPE B** when entered
   * **CLONES**: does not change when entered.
 
 `frontend.c` also calls this function with $a_0 = 43$ and $a_1 = 87$ but it isn't completely clear what this is used for (maybe something to do with the resulting cheat names when entered?).
