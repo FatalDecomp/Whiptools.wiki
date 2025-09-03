@@ -39,7 +39,7 @@ Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st
 
 Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the revised format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for details of these formats.
 
-`sample-files/DEFAULT.HMP` uses the original format as an example. Some More .HMP files are available [here](https://hydrogenaudio.org/index.php/topic,98935.0.html).
+`sample-files/DEFAULT.HMP` uses the original format as an example. More .HMP files are available [here](https://hydrogenaudio.org/index.php/topic,98935.0.html).
 
 ## Bitmap files (.BM, .DRH)
 
