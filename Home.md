@@ -59,7 +59,9 @@ Track file resources:
 
 ## MIDI files (.HMP)
 
-HMP MIDI format, 31st January 1995 revision. Files start with `HMIMIDIP013195`.
+Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st 1995 revision of the .HMP format (`HMIMIDIP013195` header).
+
+Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the compatible format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for details of these formats.
 
 ## Wave files (.RAW/.RFR/.RGE and decoded .KC)
 
