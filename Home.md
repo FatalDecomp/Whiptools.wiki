@@ -39,7 +39,7 @@ Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st
 
 Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the revised format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for details of these formats.
 
-Some sample .HMP files are available [here](https://hydrogenaudio.org/index.php/topic,98935.0.html).
+`sample-files/DEFAULT.HMP` uses the original format as an example. Some More .HMP files are available [here](https://hydrogenaudio.org/index.php/topic,98935.0.html).
 
 ## Bitmap files (.BM, .DRH)
 
@@ -56,13 +56,7 @@ RGB triplets using 6 bits per channel (each byte has a maximum value of 63).
 
 All palette files supplied with the game have 256 colours (768 bytes) and may have some colours unused. However, the game can accept smaller palettes.
 
-`FRONTEND.PAL` is used for the background graphics _and_ the cars on the menu screen.
-
-### Bitmap Creator example
-
-87 colours added to `FRONTEND.PAL` at position 25:
-
-![Whiplash XP](https://github.com/ninjatobob/Whiptools/blob/861be1e5a194435069497495df881267810303f3/Whiptools/Resources/Whiplash%20XP.png)
+`FRONTEND.PAL` is used for the background graphics _and_ the cars on the menu screen. `sample-files/Whiplash XP.png` uses 87 colours added to `FRONTEND.PAL` at position 25.
 
 ## Track files (.TRK)
 
