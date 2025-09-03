@@ -37,9 +37,9 @@ KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
 
 Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st 1995 revision of the .HMP format (`HMIMIDIP013195` header).
 
-Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the revised format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for details of these formats.
+Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the revised format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for detailed specifications of these formats.
 
-`sample-files/DEFAULT.HMP` uses the original format as an example. More .HMP files are available [here](https://hydrogenaudio.org/index.php/topic,98935.0.html).
+`sample-files/DEFAULT.HMP` is an example of a file in the original format. More .HMP files in both formats are available [here](https://hydrogenaudio.org/index.php/topic,98935.0.html).
 
 ## Bitmap files (.BM, .DRH)
 
