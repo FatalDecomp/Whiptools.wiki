@@ -25,6 +25,20 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
 # File formats
 
+## Wave files (.RAW/.RFR/.RGE and decoded .KC)
+
+11025 Hz 8 bit mono PCM.
+
+French (.RFR) and German (.RGE) audio files are included in the Fatal Racing version of the game alongside English audio (.RAW).
+
+KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
+
+## MIDI files (.HMP)
+
+Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st 1995 revision of the .HMP format (`HMIMIDIP013195` header).
+
+Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the revised format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for details of these formats.
+
 ## Bitmap files (.BM, .DRH)
 
 Raw bitmaps. Each byte represents a pixel and specifies the position in the palette to be used (0-255).
@@ -56,17 +70,3 @@ Track file resources:
 
 * [Detailed specification of track file structure](https://wiki.get-good.net/index.php?title=Modding_Whiplash/Fatal_Racing#TRK_file_structure)
 * [Track editor](https://github.com/Zizin13/RollerTrackEditor) by [@Zizin13](https://github.com/Zizin13/)
-
-## MIDI files (.HMP)
-
-Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st 1995 revision of the .HMP format (`HMIMIDIP013195` header).
-
-Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the compatible format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for details of these formats.
-
-## Wave files (.RAW/.RFR/.RGE and decoded .KC)
-
-11025 Hz 8 bit mono PCM.
-
-French (.RFR) and German (.RGE) audio files are included in the Fatal Racing version of the game alongside English audio (.RAW).
-
-KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
