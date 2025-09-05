@@ -18,18 +18,18 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
   By decoding `PASSWORD.INI` in the Whiplash version of the game (not Fatal Racing) we can find two undocumented cheat names:
 
-  * **PROCESS**: used for floating-point error debugging and changes to **TYPE A** or **TYPE B** when entered
+  * **PROCESS**: performs a Pentium FDIV bug check and changes to **TYPE A** if the bug is found or **TYPE B** if not
   * **CLONES**: not implemented.
 
 `frontend.c` also calls this function with $a_0 = 43$ and $a_1 = 87$ to decode/re-encode the list of cheat names.
 
 # File formats
 
-## Wave files (.RAW/.RFR/.RGE and decoded .KC)
+## Wave files (.RAW/.RFR/.RGE/.RBP/.RSS and decoded .KC)
 
 11025 Hz 8 bit mono PCM.
 
-French (.RFR) and German (.RGE) audio files are included in the Fatal Racing version of the game alongside English audio (.RAW).
+French (.RFR) and German (.RGE) audio files are included in the European release of Fatal Racing alongside English audio (.RAW). The South American release of Fatal Racing contains Brazilian Portuguese (.RBP) and South American Spanish (.RSS) audio files.
 
 KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
 
