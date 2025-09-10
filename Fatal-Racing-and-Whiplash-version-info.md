@@ -165,7 +165,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 * `L`: Toggle AI line
 * `.`: Add damage to player's car
 
-# Fatal Racing V2.0 patch notes
+# Fatal Racing V2.0 Patch notes
 * Configuration/Miscellaneous: changed **FALSE STARTS** to **ENGINE DAMAGE**
 * Configuration/GFX Detail: added perspective correction setting
 * Players/Network: added multiple rooms and messaging
@@ -189,9 +189,9 @@ Note: Whiplash has feature parity with Fatal Racing V2.0.
 ![WHIPENDA.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDA.png)
 
 ![WHIPENDB.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDB.png)
-## Whiplash 1.2 patch
+## Whiplash 1.2 Patch
 `WHIP.EXE` run with `-X` modifier to disable SVGA mode completely. Note the 200% screen size.
 
 ![WHIP -X](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIP-X.png)
-## Windows installer
+## Windows Installer
 ![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/4bcc6b6eee9d4d39c12993bc807b21aaf47b8935/media/autorun.exe.png)
