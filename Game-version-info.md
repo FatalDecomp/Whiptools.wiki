@@ -1,4 +1,4 @@
-# Overview of releases
+# Release overview
 Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-pc-redump)
 <table>
   <thead>
@@ -28,7 +28,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
       <td>1995-08-11</td>
       <td>945,895</td>
       <td><code>17ACA1EA3F25F182A8331B0EA8475E3D81299E27</code></td>
-      <td>Reads unmangled files. Includes unreleased tracks and debug functions. <a href="https://www.betaarchive.com/forum/viewtopic.php?t=31243">Source</a></td>
+      <td>Reads unmangled files. Includes unreleased tracks and debug keys. <a href="https://www.betaarchive.com/forum/viewtopic.php?t=31243">Source</a></td>
     </tr>
     <tr>
       <td rowspan="3"><b>Fatal Racing</b></td>
@@ -144,9 +144,34 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 </table>
 
 # Fatal Racing V2.0 patch notes
-* Added CHEATPAL.PAL
-* Changed FALSE STARTS to ENGINE DAMAGE
+* Added `CHEATPAL.PAL`
+* Changed **FALSE STARTS** to **ENGINE DAMAGE**
 * Added perspective correction setting
-* Added modem and network support
-* Added the following cheats: PROCESS, MRFROSTY, MR ZOOM, TACHYONS, YOTARACE, CLONES (not implemented), TINYTOTS, WARPGATE, FREAKY
-Note: Whiplash has the same features as Fatal Racing V2.0.
+* Added multiple rooms and messaging to network mode
+* Added serial link and modem support
+* Added the following cheats: **PROCESS**, **MRFROSTY**, **MR ZOOM**, **TACHYONS**, **YOTARACE**, **CLONES** (not implemented), **TINYTOTS**, **WARPGATE**, **FREAKY**
+* Faster cars
+
+Note: Whiplash has feature parity with Fatal Racing V2.0.
+
+# Fatal Racing Beta debug keys
+* `E`: Toggle fixed camera
+* `H`: Toggle wireframe
+* `L`: Toggle AI line
+* `.`: Add damage to player's car
+
+# Screenshots
+## Fatal Racing Demo and Beta
+![COPYSCRN.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/COPYSCRN.png)
+![FATAL64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/FATAL64.png)
+![DEMO64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/DEMO64.png)
+## Whiplash Demo
+![WHIPTIT.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPTIT.png)
+![WHIPENDA.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDA.png)
+![WHIPENDB.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDB.png)
+## Whiplash 1.2 Patch
+`WHIP.EXE` run with `-X` modifier to disable SVGA mode completely. Note the 200% screen size:
+
+![WHIP -X](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIP-X.png)
+## Windows installer
+![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/4bcc6b6eee9d4d39c12993bc807b21aaf47b8935/media/autorun.exe.png)
