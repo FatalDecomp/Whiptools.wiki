@@ -52,11 +52,11 @@ Raw bitmaps. Each byte represents a pixel and specifies the position in the pale
 
 ## Palette files (.PAL)
 
-RGB triplets using 6 bits per channel (each byte has a maximum value of 63).
+RGB triplets using 6 bits per channel (each byte has a maximum value of 63) as described [here](https://moddingwiki.shikadi.net/wiki/VGA_Palette).
 
 All palette files supplied with the game have 256 colours (768 bytes) and may have some colours unused. However, the game can accept smaller palettes.
 
-`FRONTEND.PAL` is used for the background graphics _and_ the cars on the menu screen. `sample-files/Whiplash XP.png` uses 87 colours added to `FRONTEND.PAL` at position 25.
+`FRONTEND.PAL` is used for the background graphics _and_ the cars on the menu screen. `media/Whiplash XP.png` uses 87 colours added to `FRONTEND.PAL` at position 25.
 
 ## Track files (.TRK)
 
