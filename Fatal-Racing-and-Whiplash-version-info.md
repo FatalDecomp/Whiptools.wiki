@@ -1,4 +1,4 @@
-# Release overview
+# Comparison of releases
 Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-pc-redump)
 <table>
   <thead>
@@ -144,13 +144,13 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 </table>
 
 # Fatal Racing V2.0 patch notes
+* Configuration/Miscellaneous: changed **FALSE STARTS** to **ENGINE DAMAGE**
+* Configuration/GFX Detail: added perspective correction setting
+* Players/Network: added multiple rooms and messaging
+* Players: added serial link and modem support
+* Added the following cheats in `PASSWORD.INI`: **PROCESS**, **MRFROSTY**, **MR ZOOM**, **TACHYONS**, **YOTARACE**, **CLONES** (not implemented), **TINYTOTS**, **WARPGATE**, **FREAKY**
 * Added `CHEATPAL.PAL`
-* Changed **FALSE STARTS** to **ENGINE DAMAGE**
-* Added perspective correction setting
-* Added multiple rooms and messaging to network mode
-* Added serial link and modem support
-* Added the following cheats: **PROCESS**, **MRFROSTY**, **MR ZOOM**, **TACHYONS**, **YOTARACE**, **CLONES** (not implemented), **TINYTOTS**, **WARPGATE**, **FREAKY**
-* Faster cars
+* Made cars faster
 
 Note: Whiplash has feature parity with Fatal Racing V2.0.
 
