@@ -179,13 +179,17 @@ Note: Whiplash has feature parity with Fatal Racing V2.0.
 # Screenshots
 ## Fatal Racing Demo and Beta
 ![COPYSCRN.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/COPYSCRN.png)
+
 ![FATAL64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/FATAL64.png)
+
 ![DEMO64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/DEMO64.png)
 ## Whiplash Demo
 ![WHIPTIT.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPTIT.png)
+
 ![WHIPENDA.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDA.png)
+
 ![WHIPENDB.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDB.png)
-## Whiplash 1.2 Patch
+## Whiplash 1.2 patch
 `WHIP.EXE` run with `-X` modifier to disable SVGA mode completely. Note the 200% screen size.
 
 ![WHIP -X](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIP-X.png)
