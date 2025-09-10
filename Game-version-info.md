@@ -5,7 +5,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
     <tr>
       <th>Category</th>
       <th>Release</th>
-      <th>.EXE Name</th>
+      <th>.EXE name</th>
       <th>Build date</th>
       <th>Size (bytes)</th>
       <th>SHA-1</th>
