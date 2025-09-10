@@ -170,7 +170,7 @@ Note: Whiplash has feature parity with Fatal Racing V2.0.
 ![WHIPENDA.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDA.png)
 ![WHIPENDB.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDB.png)
 ## Whiplash 1.2 Patch
-`WHIP.EXE` run with `-X` modifier to disable SVGA mode completely. Note the 200% screen size:
+`WHIP.EXE` run with `-X` modifier to disable SVGA mode completely. Note the 200% screen size.
 
 ![WHIP -X](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIP-X.png)
 ## Windows installer
