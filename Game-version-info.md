@@ -1,4 +1,4 @@
-# Game versions
+# Overview of releases
 Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-pc-redump)
 <table>
   <thead>
@@ -143,7 +143,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
   </tbody>
 </table>
 
-# Fatal Racing V1.0 to V2.0 differences
+# Fatal Racing V2.0 patch notes
 * Added CHEATPAL.PAL
 * Changed FALSE STARTS to ENGINE DAMAGE
 * Added perspective correction setting
