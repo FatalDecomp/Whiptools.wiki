@@ -159,6 +159,12 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
   </tbody>
 </table>
 
+# Fatal Racing Beta debug keys
+* `E`: Toggle fixed camera
+* `H`: Toggle wireframe
+* `L`: Toggle AI line
+* `.`: Add damage to player's car
+
 # Fatal Racing V2.0 patch notes
 * Configuration/Miscellaneous: changed **FALSE STARTS** to **ENGINE DAMAGE**
 * Configuration/GFX Detail: added perspective correction setting
@@ -169,12 +175,6 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 * Made cars faster
 
 Note: Whiplash has feature parity with Fatal Racing V2.0.
-
-# Fatal Racing Beta debug keys
-* `E`: Toggle fixed camera
-* `H`: Toggle wireframe
-* `L`: Toggle AI line
-* `.`: Add damage to player's car
 
 # Screenshots
 ## Fatal Racing Demo and Beta
