@@ -165,7 +165,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 * `L`: Toggle AI line
 * `.`: Add damage to player's car
 
-# Fatal Racing V2.0 Patch notes
+# Fatal Racing V2.0 patch notes
 * Configuration/Miscellaneous: changed **FALSE STARTS** to **ENGINE DAMAGE**
 * Configuration/GFX Detail: added perspective correction setting
 * Players/Network: added multiple rooms and messaging
