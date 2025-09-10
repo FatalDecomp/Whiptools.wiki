@@ -194,4 +194,6 @@ Note: Whiplash has feature parity with Fatal Racing V2.0.
 
 ![WHIP -X](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIP-X.png)
 ## Windows Installer
-![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/4bcc6b6eee9d4d39c12993bc807b21aaf47b8935/media/autorun.exe.png)
+![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/6680b5b93479a97fe1667d1837cb91941ac2fa03/media/whipinstall1.png)
+
+![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/6680b5b93479a97fe1667d1837cb91941ac2fa03/media/whipinstall2.png)
