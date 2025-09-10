@@ -116,7 +116,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
       <td>1,384,754</td>
       <td>2A91636D4CFBA8BB952C
           0F97769B94AEB010731A</td>
-      <td>V1.0 game version. Bundled with Orchid Righteous 3D Voodoo 1 card. Released with Actua Soccer 3D</td>
+      <td>Bundled with Orchid Righteous 3D Voodoo 1 card. Released with Actua Soccer 3D</td>
     </tr>
     <tr>
       <td>Whiplash 3D</td>
