@@ -163,7 +163,7 @@ Source unless otherwise stated: [Link](https://archive.org/details/fatalracing-p
       <td>957,858</td>
       <td>AF41BCDE7F0638780BD5 
           FFFCF23117A24B0E1082</td>
-      <td><a href="https://archive.org/details/whiplash_202110">HP OEM release</a></td>
+      <td>HP OEM release. <a href="https://archive.org/details/whiplash_202110">Source</a></td>
     </tr>
   </tbody>
 </table>
