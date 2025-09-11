@@ -194,7 +194,11 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 Note: Whiplash has feature parity with Fatal Racing V2.0.
 
 # Screenshots
-## Fatal Racing Demo and Beta
+## Fatal Racing Non-Playable Demo
+![Non-Playable Demo](https://github.com/FatalDecomp/Whiptools/blob/b3c94153175307d44d5df61e20237e7f0cccc3ff/media/npdemo1.png)
+
+![Non-Playable Demo](https://github.com/FatalDecomp/Whiptools/blob/b3c94153175307d44d5df61e20237e7f0cccc3ff/media/npdemo2.png)
+## Fatal Racing Playable Demo and Beta
 ![COPYSCRN.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/COPYSCRN.png)
 
 ![FATAL64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/FATAL64.png)
