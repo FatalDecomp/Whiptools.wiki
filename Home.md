@@ -8,7 +8,7 @@
 
 The source code of _Actua Soccer/UEFA Euro 96 England_ was accidentally distributed on the [cover disc](https://archive.org/details/Joystick_Magazine_-_Numero_CD_071_-_Mai_1996) of issue 71 (May 1996) of French computer magazine _Joystick_, including the original `UNMANGLE.C`.
 
-Note that `UNMANGLE.C` ignores the 4-byte header containing the unmangled file length and instead terminates the output when a zero control byte is found. However, the header seems to be used somewhere else because lowering its value crashes the game.
+Note that `UNMANGLE.C` ignores the 4-byte header containing the unmangled file length and instead terminates the output when a zero control byte is found. However, the header is used by `loadfile` and `getcompactedfilelength` in `SOUND.C`.
 
 # File decoding
 
