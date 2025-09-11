@@ -14,14 +14,23 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2"><b>Pre-release</b></td>
-      <td>Fatal Racing Demo</td>
+      <td rowspan="3"><b>Pre-release</b></td>
+      <td>Fatal Racing Non-Playable Demo</td>
+      <td><code>FATAL</code></td>
+      <td>1995-07-13</td>
+      <td>666,983</td>
+      <td>EA46DE241F626F5B9590
+          A56E75C72D6C0E3A6778</td>
+      <td>Earliest known version. <a href="https://archive.org/details/score21cd">Source</a></td>
+    </tr>
+    <tr>
+      <td>Fatal Racing Playable Demo</td>
       <td><code>FATAL</code></td>
       <td>1995-08-05</td>
       <td>801,053</td>
       <td>FDA0A549385BAA721571
           84F151F1BD02B1432BF2</td>
-      <td>Reads unmangled files. Only Auto Ariel playable. Only includes Tsunami Twister</td>
+      <td>Reads unmangled files. Only Auto Ariel playable. Only includes Tsunami Twister. <a href="https://archive.org/details/pc-zone-december-1995">Source</a></td>
     </tr>
     <tr>
       <td>Fatal Racing Beta</td>
