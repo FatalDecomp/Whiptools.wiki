@@ -195,6 +195,8 @@ Note: Whiplash has feature parity with Fatal Racing V2.0.
 
 # Screenshots
 ## Fatal Racing Non-Playable Demo
+Also contains some 320x200 .BM files.
+
 ![Non-Playable Demo](https://github.com/FatalDecomp/Whiptools/blob/b3c94153175307d44d5df61e20237e7f0cccc3ff/media/npdemo1.png)
 
 ![Non-Playable Demo](https://github.com/FatalDecomp/Whiptools/blob/b3c94153175307d44d5df61e20237e7f0cccc3ff/media/npdemo2.png)
