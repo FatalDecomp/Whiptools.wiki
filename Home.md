@@ -2,7 +2,13 @@
 
 # File unmangling
 
-"RLE algorithm on steroids" adapted from [this implementation](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core). Files are mangled in the release versions of Fatal Racing and Whiplash but not in the Fatal Racing beta.
+"RLE algorithm on steroids" adapted from [this implementation](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core). Files are mangled in the release versions of _Fatal Racing_ and _Whiplash_ but not in the _Fatal Racing_ demo or beta.
+
+## Original unmangler
+
+The source code of _Actua Soccer/UEFA Euro 96 England_ was accidentally distributed on the [cover disc](https://archive.org/details/Joystick_Magazine_-_Numero_CD_071_-_Mai_1996) of issue 71 (May 1996) of French computer magazine _Joystick_, including the original `UNMANGLE.C`.
+
+Note that `UNMANGLE.C` ignores the 4-byte header containing the unmangled file length and instead terminates the output when a zero control byte is found. However, the header seems to be used somewhere else because lowering its value crashes the game.
 
 # File decoding
 
@@ -16,7 +22,7 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
 * `PASSWORD.INI`: $a_0 = 23$, $a_1 = 37$
 
-  By decoding `PASSWORD.INI` in the Whiplash version of the game (not Fatal Racing) we can find two undocumented cheat names:
+  By decoding `PASSWORD.INI` in _Fatal Racing_ V2.0 builds or _Whiplash_ we can find two undocumented cheat names:
 
   * **PROCESS**: performs a Pentium FDIV bug check and changes to **TYPE A** if the bug is found or **TYPE B** if not
   * **CLONES**: not implemented.
@@ -29,13 +35,13 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
 11025 Hz 8 bit mono PCM.
 
-French (.RFR) and German (.RGE) audio files are included in the European release of Fatal Racing alongside English audio (.RAW). The South American release of Fatal Racing contains Brazilian Portuguese (.RBP) and South American Spanish (.RSS) audio files.
+French (.RFR) and German (.RGE) audio files are included in the European release of _Fatal Racing_ alongside English audio (.RAW). The South American _Fatal Racing_ release contains Brazilian Portuguese (.RBP) and South American Spanish (.RSS) audio files.
 
-KC likely stands for Kevin Crossley, Fatal Racing/Whiplash's track designer.
+KC likely stands for Kevin Crossley, the game's track designer.
 
 ## MIDI files (.HMP)
 
-Human Machine Interfaces MIDI files. Fatal Racing/Whiplash uses the January 31st 1995 revision of the .HMP format (`HMIMIDIP013195` header).
+Human Machine Interfaces MIDI files. _Fatal Racing/Whiplash_ uses the January 31st 1995 revision of the .HMP format (`HMIMIDIP013195` header).
 
 Whiptools can convert the more common original .HMP format (`HMIMIDIP` header) to the revised format. See [this page](https://github.com/Mindwerks/wildmidi/issues/75#issuecomment-42180759) for detailed specifications of these formats.
 
