@@ -159,11 +159,19 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
   </tbody>
 </table>
 
-# Fatal Racing Beta debug keys
+# Fatal Racing Beta unique features
+### Undocumented keys
+* `C`: Toggle car collisions (chase and behind views)
 * `E`: Toggle fixed camera
 * `H`: Toggle wireframe
 * `L`: Toggle AI line
-* `.`: Add damage to player's car
+* `N`: Toggle names
+* `P`: Save screenshot as `PHOTOnnn.TGA`
+* `.`: Add damage to own car
+### Additional view options
+* **CAMERA** (TV camera)
+* **ABOVE**
+* **SIDE**
 
 # Fatal Racing V2.0 patch notes
 * Configuration/Miscellaneous: changed **FALSE STARTS** to **ENGINE DAMAGE**
