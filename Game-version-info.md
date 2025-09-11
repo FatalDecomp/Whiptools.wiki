@@ -161,8 +161,8 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 
 # Fatal Racing Beta unique features
 ### Undocumented keys
-* `C`: Toggle car collisions (chase and behind views)
-* `E`: Toggle fixed camera
+* `C`: Toggle car collisions
+* `E`: Toggle fixed camera (chase and behind views)
 * `H`: Toggle wireframe
 * `L`: Toggle AI line
 * `N`: Toggle names
