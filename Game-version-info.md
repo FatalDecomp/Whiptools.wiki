@@ -1,5 +1,5 @@
 # Comparison of releases
-Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-pc-redump)
+Source unless otherwise stated: [Link](https://archive.org/details/fatalracing-pc-redump)
 <table>
   <thead>
     <tr>
