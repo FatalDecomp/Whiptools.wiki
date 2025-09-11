@@ -30,7 +30,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
       <td>945,895</td>
       <td>17ACA1EA3F25F182A833
           1B0EA8475E3D81299E27</td>
-      <td>Reads unmangled files. Includes unreleased tracks and debug keys.
+      <td>Reads unmangled files. Includes unreleased tracks, undocumented keys and additional view options.
           <a href="https://www.betaarchive.com/forum/viewtopic.php?t=31243">Source</a></td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@ Source unless otherwise stated: [Link](https://archive.org/download/fatalracing-
 # Fatal Racing Beta unique features
 ### Undocumented keys
 * `C`: Toggle car collisions
-* `E`: Toggle fixed camera (chase and behind views)
+* `E`: Toggle static camera (chase and behind views)
 * `H`: Toggle wireframe
 * `L`: Toggle AI line
 * `N`: Toggle names
