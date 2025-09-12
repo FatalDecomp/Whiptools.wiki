@@ -68,7 +68,7 @@ Source unless otherwise stated: [Link](https://archive.org/details/fatalracing-p
       <td>960,290</td>
       <td>4558A44D75833777B402
           1BECECFC14A5542B2753</td>
-      <td>Includes exclusive nitrous effect on MAYTE cheat car</td>
+      <td>Includes exclusive nitrous effect on MAYTE cheat car. [Source](https://archive.org/details/scan-0001_20201020)</td>
     </tr>
     <tr>
       <td rowspan="3"><b>Whiplash</b></td>
