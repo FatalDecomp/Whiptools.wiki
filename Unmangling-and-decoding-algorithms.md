@@ -16,7 +16,7 @@ The Whiptools unmangler is adapted from [this implementation](https://gist.githu
 
 ### Control byte
 
-One of eight functions is performed depending on the control byte (next unread byte). Gremlin's original unmangler implementation examines the top bits of the control byte to determine the required function as follows:
+One of eight functions is performed depending on the control byte (next unread byte). Gremlin's original unmangler implementation uses a bitwise decision tree to determine the required function as follows:
 <table>
   <tr>
     <th colspan="5">Literal / Diff / Repeat<br><code>0xxxxxxx</code></th>
