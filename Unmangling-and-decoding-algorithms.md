@@ -112,4 +112,4 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
   * **PROCESS**: performs a Pentium FDIV bug check and changes to **TYPE A** if the bug is found or **TYPE B** if not
   * **CLONES**: not implemented.
 
-`frontend.c` also calls this function with $a_0 = 43$ and $a_1 = 87$ to decode/re-encode the list of cheat names.
+`FRONTEND.C` also calls this function with $a_0 = 43$ and $a_1 = 87$ to decode/re-encode the list of cheat names.
