@@ -41,7 +41,7 @@ One of eight functions is performed depending on the control byte (next unread b
     <th>Word repeat<br><code>0111xxxx</code></th>
   </tr>
   <tr>
-    <th><code>0x00</code> to <code>0x3F</code></th>
+    <th><code>0x01</code> to <code>0x3F</code></th>
     <th><code>0x40</code> to <code>0x4F</code></th>
     <th><code>0x50</code> to <code>0x5F</code></th>
     <th><code>0x60</code> to <code>0x6F</code></th>
@@ -52,9 +52,11 @@ One of eight functions is performed depending on the control byte (next unread b
   </tr>
 </table>
 
-### Literal (`0x00` to `0x3F`)
+`0x00` is reserved for signalling the end of the mangled data.
+
+### Literal (`0x01` to `0x3F`)
 Copy raw bytes from input to output.
-* **Length:** 0 to 63 bytes (value of the control byte).
+* **Length:** 1 to 63 bytes (value of the control byte).
 
 ### Byte difference (`0x40` to `0x4F`)
 Generate bytes based on the delta of the last 2 bytes in output. Each next byte = previous byte + delta.
@@ -86,9 +88,6 @@ Clone multiple bytes from an earlier position in output, with offset and length 
 Clone multiple bytes from an earlier position in output, with offset and length from the next 2 input bytes.
 * **Offset:** `((control & 0x1F) << 8) + nextByte1 + 3` (3 to 8194 bytes).
 * **Length:** `nextByte2 + 5` (5 to 260 bytes).
-
-### Terminate output (`0x00`)
-The input must end with a zero control byte.
 
 ## Original unmangler implementation
 
