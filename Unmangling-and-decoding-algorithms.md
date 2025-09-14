@@ -81,7 +81,7 @@ Clone 3 bytes from an earlier position in output.
 
 ### Medium block (`0xC0` to `0xDF`)
 Clone multiple bytes from an earlier position in output, with offset and length from the next input byte.
-* **Offset:** `((control & 0x03) << 8) + nextByte + 3` (3 to 1027 bytes).
+* **Offset:** `((control & 0x03) << 8) + nextByte + 3` (3 to 1026 bytes).
 * **Length:** `((control >> 2) & 0x07) + 4` (4 to 11 bytes).
 
 ### Long block (`0xE0` to `0xFF`)
