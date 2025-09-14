@@ -41,14 +41,14 @@ One of eight functions is performed depending on the control byte (next unread b
     <th>Word clone<br><code>0111xxxx</code></th>
   </tr>
   <tr>
-    <th>0x00 to 0x3F</th>
-    <th>0x40 to 0x4F</th>
-    <th>0x50 to 0x5F</th>
-    <th>0x60 to 0x6F</th>
-    <th>0x70 to 0x7F</th>
-    <th>0x80 to 0xBF</th>
-    <th>0xC0 to 0xDF</th>
-    <th>0xE0 to 0xFF</th>
+    <th><code>0x00</code>-<code>0x3F</code></th>
+    <th><code>0x40</code>-<code>0x4F</code></th>
+    <th><code>0x50</code>-<code>0x5F</code></th>
+    <th><code>0x60</code>-<code>0x6F</code></th>
+    <th><code>0x70</code>-<code>0x7F</code></th>
+    <th><code>0x80</code>-<code>0xBF</code></th>
+    <th><code>0xC0</code>-<code>0xDF</code></th>
+    <th><code>0xE0</code>-<code>0xFF</code></th>
   </tr>
 </table>
 
