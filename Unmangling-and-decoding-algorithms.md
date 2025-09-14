@@ -76,7 +76,7 @@ Repeat the last word in output multiple times.
 
 ### Short block (`0x80` to `0xBF`)
 Clone 3 bytes from an earlier position in output.
-* **Offset:** `(control & 0x3F)` (0 to 63 bytes).
+* **Offset:** `(control & 0x3F) + 3` (3 to 66 bytes).
 * **Length:** 3 bytes.
 
 ### Medium block (`0xC0` to `0xDF`)
