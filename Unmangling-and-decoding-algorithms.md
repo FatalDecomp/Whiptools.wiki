@@ -16,40 +16,39 @@ The Whiptools unmangler is adapted from [this implementation](https://gist.githu
 
 ### Control byte
 
-One of eight functions is performed depending on the control byte (next unread byte):
-
+One of eight functions is performed depending on the control byte (next unread byte). Gremlin's original unmangler implementation examines the top bits of the control byte to determine the required function as follows:
 <table>
   <tr>
-    <th colspan="5" style="text-align:center;">Literal / Diff / Clone<br><code>0xxxxxxx</code></th>
-    <th colspan="3" style="text-align:center;">Block<br><code>1xxxxxxx</code></th>
+    <th colspan="5">Literal / Diff / Clone<br><code>0xxxxxxx</code></th>
+    <th colspan="3">Block<br><code>1xxxxxxx</code></th>
   </tr>
   <tr>
-    <th rowspan="3" style="text-align:center;">Literal<br><code>00xxxxxx</code></th>
-    <th colspan="4" style="text-align:center;">Diff / Clone<br><code>01xxxxxx</code></th>
-    <th rowspan="3" style="text-align:center;">Short block<br><code>10xxxxxx</code></th>
-    <th colspan="2" style="text-align:center;">Medium / Long block<br><code>11xxxxxx</code></th>
+    <th rowspan="3">Literal<br><code>00xxxxxx</code></th>
+    <th colspan="4">Diff / Clone<br><code>01xxxxxx</code></th>
+    <th rowspan="3">Short block<br><code>10xxxxxx</code></th>
+    <th colspan="2">Medium / Long block<br><code>11xxxxxx</code></th>
   </tr>
   <tr>
-    <th colspan="2" style="text-align:center;">Diff<br><code>010xxxxx</code></th>
-    <th colspan="2" style="text-align:center;">Clone<br><code>011xxxxx</code></th>
-    <th rowspan="2" style="text-align:center;">Medium block<br><code>110xxxxx</code></th>
-    <th rowspan="2" style="text-align:center;">Long block<br><code>111xxxxx</code></th>
+    <th colspan="2">Diff<br><code>010xxxxx</code></th>
+    <th colspan="2">Clone<br><code>011xxxxx</code></th>
+    <th rowspan="2">Medium block<br><code>110xxxxx</code></th>
+    <th rowspan="2">Long block<br><code>111xxxxx</code></th>
   </tr>
   <tr>
-    <th style="text-align:center;">Byte diff<br><code>0100xxxx</code></th>
-    <th style="text-align:center;">Word diff<br><code>0101xxxx</code></th>
-    <th style="text-align:center;">Byte clone<br><code>0110xxxx</code></th>
-    <th style="text-align:center;">Word clone<br><code>0111xxxx</code></th>
+    <th>Byte diff<br><code>0100xxxx</code></th>
+    <th>Word diff<br><code>0101xxxx</code></th>
+    <th>Byte clone<br><code>0110xxxx</code></th>
+    <th>Word clone<br><code>0111xxxx</code></th>
   </tr>
   <tr>
-    <th style="text-align:center;">0x00–0x3F</th>
-    <th style="text-align:center;">0x40–0x4F</th>
-    <th style="text-align:center;">0x50–0x5F</th>
-    <th style="text-align:center;">0x60–0x6F</th> 
-    <th style="text-align:center;">0x70–0x7F</th>
-    <th style="text-align:center;">0x80–0xBF</th>
-    <th style="text-align:center;">0xC0–0xDF</th>
-    <th style="text-align:center;">0xE0–0xFF</th>
+    <th><code>0x00</code> to <code>0x3F</code></th>
+    <th><code>0x40</code> to <code>0x4F</code></th>
+    <th><code>0x50</code> to <code>0x5F</code></th>
+    <th><code>0x60</code> to <code>0x6F</code></th> 
+    <th><code>0x70</code> to <code>0x7F</code></th>
+    <th><code>0x80</code> to <code>0xBF</code></th>
+    <th><code>0xC0</code> to <code>0xDF</code></th>
+    <th><code>0xE0</code> to <code>0xFF</code></th>
   </tr>
 </table>
 
