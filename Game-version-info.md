@@ -14,7 +14,7 @@ Source unless otherwise stated: [Link](https://archive.org/details/fatalracing-p
   </thead>
   <tbody>
     <tr>
-      <td rowspan="3"><b>Fatal Racing Pre-release</b></td>
+      <td rowspan="3"><b>Pre-release</b></td>
       <td>Non-Playable Demo</td>
       <td><code>FATAL</code></td>
       <td>1995-07-13</td>
