@@ -7,3 +7,9 @@
 * [**File formats**](https://github.com/ninjatobob/Whiptools/wiki/File-formats): Information on wave, MIDI, bitmap, palette and track files.
 
 * [**Game version info**](https://github.com/FatalDecomp/Whiptools/wiki/Game-version-info): Detailed comparison of _Fatal Racing/Whiplash_ releases.
+
+### Resources
+
+* [Implementation of the unmangling algorithm](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core)
+
+* [Decompilation of sound.c](https://github.com/Zizin13/ROLLER/blob/b16cacf124f4ff2654fc3f8f77e7760780c49879/PROJECTS/ROLLER/sound.c) by [@Zizin13](https://github.com/Zizin13)
