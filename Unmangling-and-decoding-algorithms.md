@@ -109,7 +109,7 @@ Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL
 
   By decoding `PASSWORD.INI` in _Fatal Racing_ V2.0 builds or _Whiplash_ we can find two undocumented cheat names:
 
-  * **PROCESS**: performs a Pentium FDIV bug check and changes to **TYPE A** if the bug is found or **TYPE B** if not
+  * **PROCESS**: performs a Pentium FDIV bug check and changes to **TYPE A** if the bug is found or **TYPE B** if not.
   * **CLONES**: not implemented.
 
 `FRONTEND.C` also calls this function with $a_0 = 43$ and $a_1 = 87$ to decode/re-encode the list of cheat names.
