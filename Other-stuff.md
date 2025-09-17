@@ -10,9 +10,9 @@ Game engine runs at 36 Hz (before any speed up cheats).
 
 * $WorldSpeed$ (used in .TRK files) $= EngineSpeed \\times 2.2$
 
-* $mph = WorldSpeed / 3$
+* mph $= WorldSpeed / 3$
 
-* $km/h = WorldSpeed \\times 0.625$
+* km/h $= WorldSpeed \\times 0.625$
 
 Note: 1 mph = 1.875 km/h in the Whiplashverse.
 
