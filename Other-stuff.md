@@ -21,7 +21,7 @@ Normal car set:
 <table>
   <tr>
     <th rowspan="2">Car</th>
-    <th colspan="6">Max speed in each gear (engine units)</th>
+    <th colspan="6">Max speed in each gear (<i>EngineSpeed</i>)</th>
     <th colspan="6">Max speed in each gear (mph)</th>
   </tr>
   <tr>
@@ -98,7 +98,7 @@ Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop 
 <table>
   <tr>
     <th rowspan="2">Car</th>
-    <th rowspan="2">Drag</th>
+    <th rowspan="2"><i>Drag</i></th>
     <th colspan="3">Decel (mph/s)</th>
     <th colspan="3">Vmax-0 (s)</th>
   </tr>
@@ -171,7 +171,7 @@ Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop 
 <table>
   <tr>
     <th>Audio</th>
-    <th>WorldUnits</th>
+    <th><i>WorldSpeed</i></th>
     <th>mph</th>
     <th>km/h</th>
   </tr>
