@@ -4,21 +4,17 @@ Game engine runs at 36 Hz (before any speed up cheats).
 
 # Speed unit conversion
 
-`ENGINES.C` defines the max speed in each gear for each car ($EngineSpeed$).
+`ENGINES.C` defines max speed constants for each gear for each car. `CAR.C` converts these into units used by the handling engine (`CONTROL.C`) and track files by multiplying them by 2.2 (let's call these "Whips").
 
-`CAR.C` converts $EngineSpeed$ into $WorldSpeed$ which is used in the handling code (`CONTROL.C`) as well as .TRK files.
+`FUNC2.C` converts Whips into mph and km/h which are displayed in the UI.
 
-* $WorldSpeed = EngineSpeed \\times 2.2$
+* mph $= Whips / 3$
 
-`FUNC2.C` converts $WorldSpeed$ into mph and km/h which are displayed in the UI.
-
-* mph $= WorldSpeed / 3$
-
-* km/h $= WorldSpeed \\times 0.625$
+* km/h $= Whips \\times 0.625$
 
 Note: 1 mph = 1.875 km/h in the Whiplashverse.
 
-# Car stats
+# Gear speeds
 
 ## Max speeds in each gear
 Normal car set:
