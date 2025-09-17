@@ -194,7 +194,7 @@ Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop 
 <table>
   <tr>
     <th>Audio</th>
-    <th>WorldUnits</th>
+    <th><i>WorldUnits</i></th>
     <th>mph</th>
     <th>km/h</th>
   </tr>
