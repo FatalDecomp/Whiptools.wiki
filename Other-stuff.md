@@ -104,7 +104,7 @@ Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop 
   </tr>
   <tr>
     <th>Coast in gear</th>
-    <th>Coast in neutral*</th>
+    <th>Coast in neutral</th>
     <th>Brake in top gear</th>
     <th>Coast in gear</th>
     <th>Coast in neutral*</th>
