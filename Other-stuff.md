@@ -1,5 +1,7 @@
 Datamined from [ROLLER](https://github.com/FatalDecomp/ROLLER).
 
+Game engine runs at 36 Hz (before any speed up cheats).
+
 # Car stats
 
 ## Speed unit conversion
@@ -15,7 +17,7 @@ Datamined from [ROLLER](https://github.com/FatalDecomp/ROLLER).
 Note: 1 mph = 1.875 km/h in the Whiplashverse.
 
 ## Max speeds in each gear
-
+Normal car set:
 <table>
   <tr>
     <th rowspan="2">Car</th>
@@ -73,3 +75,91 @@ Note: 1 mph = 1.875 km/h in the Whiplashverse.
   </tr>
 </table>
 
+Advanced car set: multiply by 1.03.
+
+## Deceleration
+
+`ENGINES.C` contains each car's $Drag$ coefficient.
+
+Deceleration per tick (1/36s):
+
+* Coasting in gear: $\\frac{V_{max}}{Drag \\times 256}$
+
+* Coasting in neutral: $\\frac{V_{max}}{Drag \\times 256} \\times 6$
+
+* Coasting off-road (in gear or neutral): $\\frac{V_{max}}{Drag \\times 256} \\times 16$
+
+* Braking: $\\frac{V_{max}}{Drag \\times 36}$
+
+* Braking off-road: $\\frac{V_{max}}{Drag \\times 36} \\times 3$
+
+Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop from $V_{max}$ while staying in top gear.
+
+<table>
+  <tr>
+    <th rowspan="2">Car</th>
+    <th rowspan="2">Drag</th>
+    <th colspan="3">Decel (mph/s)</th>
+    <th colspan="3">Vmax-0 (s)</th>
+  </tr>
+  <tr>
+    <th>Coast in gear</th>
+    <th>Coast in neutral*</th>
+    <th>Brake in top gear</th>
+    <th>Coast in gear</th>
+    <th>Coast in neutral*</th>
+    <th>Brake in top gear</th>
+  </tr>
+  <tr>
+    <td><b>Auto Ariel</b></td>
+    <td>5.7</td><td>4.7</td><td>28.2</td><td>33.5</td>
+    <td>40.5</td><td>6.8</td><td>5.7</td>
+  </tr>
+  <tr>
+    <td><b>DeSilva</b></td>
+    <td>4.9</td><td>5.3</td><td>32.1</td><td>38.0</td>
+    <td>34.8</td><td>5.8</td><td>4.9</td>
+  </tr>
+  <tr>
+    <td><b>Pulse</b></td>
+    <td>6.2</td><td>4.4</td><td>26.3</td><td>31.2</td>
+    <td>44.1</td><td>7.3</td><td>6.2</td>
+  </tr>
+  <tr>
+    <td><b>Global</b></td>
+    <td>8.0</td><td>3.5</td><td>20.7</td><td>24.6</td>
+    <td>56.9</td><td>9.5</td><td>8.0</td>
+  </tr>
+  <tr>
+    <td><b>Million Plus</b></td>
+    <td>6.6</td><td>4.0</td><td>24.0</td><td>28.4</td>
+    <td>46.9</td><td>7.8</td><td>6.6</td>
+  </tr>
+  <tr>
+    <td><b>Mission</b></td>
+    <td>4.4</td><td>6.0</td><td>36.3</td><td>43.0</td>
+    <td>31.3</td><td>5.2</td><td>4.4</td>
+  </tr>
+  <tr>
+    <td><b>Zizin</b></td>
+    <td>6.6</td><td>4.1</td><td>24.6</td><td>29.1</td>
+    <td>46.9</td><td>7.8</td><td>6.6</td>
+  </tr>
+  <tr>
+    <td><b>Reise Wagon</b></td>
+    <td>9.7</td><td>2.9</td><td>17.7</td><td>20.9</td>
+    <td>69.0</td><td>11.5</td><td>9.7</td>
+  </tr>
+  <tr>
+    <td><b>Godley PLC (MAYTE)</b></td>
+    <td>1.9</td><td>15.5</td><td>92.8</td><td>110.0</td>
+    <td>13.5</td><td>2.3</td><td>1.9</td>
+  </tr>
+  <tr>
+    <td><b>Other cheat cars</b></td>
+    <td>2.9</td><td>10.1</td><td>60.8</td><td>72.1</td>
+    <td>20.6</td><td>3.4</td><td>2.9</td>
+  </tr>
+</table>
+
+*Theoretical assuming engine doesn't cut out.
