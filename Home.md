@@ -8,6 +8,8 @@
 
 * [**Game version info**](https://github.com/FatalDecomp/Whiptools/wiki/Game-version-info): Detailed comparison of _Fatal Racing/Whiplash_ releases.
 
+* [**Other stuff**](https://github.com/FatalDecomp/Whiptools/wiki/Other-stuff): Internal units, car stats and audio speed triggers.
+
 ### Resources
 
 * [Implementation of the unmangling algorithm](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core)
