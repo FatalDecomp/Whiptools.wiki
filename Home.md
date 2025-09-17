@@ -8,7 +8,9 @@
 
 * [**Game version info**](https://github.com/FatalDecomp/Whiptools/wiki/Game-version-info): Detailed comparison of _Fatal Racing/Whiplash_ releases.
 
-* [**Other stuff**](https://github.com/FatalDecomp/Whiptools/wiki/Other-stuff): Internal units, car stats and audio speed triggers.
+* [**Car dynamics**](https://github.com/FatalDecomp/Whiptools/wiki/Car-dynamics)
+
+* [**Other stuff**](https://github.com/FatalDecomp/Whiptools/wiki/Other-stuff)
 
 ### Resources
 
