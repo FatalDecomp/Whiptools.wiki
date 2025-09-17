@@ -2,19 +2,23 @@ Datamined from [ROLLER](https://github.com/FatalDecomp/ROLLER).
 
 Game engine runs at 36 Hz (before any speed up cheats).
 
-# Car stats
+# Speed unit conversion
 
-## Speed unit conversion
+`ENGINES.C` defines the max speed in each gear for each car ($EngineSpeed$).
 
-`ENGINES.C` contains the max speed in each gear for each car ($EngineSpeed$)
+`CAR.C` converts $EngineSpeed$ into $WorldSpeed$ which is used in the handling code (`CONTROL.C`) as well as .TRK files.
 
-* $WorldSpeed$ (used in .TRK files) $= EngineSpeed \\times 2.2$
+* $WorldSpeed = EngineSpeed \\times 2.2$
+
+`FUNC2.C` converts $WorldSpeed$ into mph and km/h which are displayed in the UI.
 
 * mph $= WorldSpeed / 3$
 
 * km/h $= WorldSpeed \\times 0.625$
 
 Note: 1 mph = 1.875 km/h in the Whiplashverse.
+
+# Car stats
 
 ## Max speeds in each gear
 Normal car set:
