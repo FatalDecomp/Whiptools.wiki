@@ -19,7 +19,6 @@ Note: 1 mph = 1.875 km/h in the Whiplashverse.
 ## Max speeds in each gear
 Normal car set:
 <table>
-  <tbody>
     <tr>
       <th rowspan="2">Car</th>
       <th colspan="6">Max speed constant for each gear</th>
@@ -81,94 +80,85 @@ Normal car set:
       <td>55</td><td>86</td><td>139</td><td>185</td><td>229</td><td><b>285</b></td>
       <td><b>627.0</b></td><td><b>209.0</b></td><td><b>391.9</b></td>
     </tr>
-  </tbody>
 </table>
 
 Advanced car set: multiply by 1.03.
 
-## Deceleration
+## Coasting
 
-`ENGINES.C` contains each car's $Drag$ coefficient.
+Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `ENGINES.C`:
 
-Deceleration per tick (1/36s):
+* Coasting in correct gear: $\\frac{V_{max}}{Drag \\times 256}$
 
-* Coasting in gear: $\\frac{V_{max}}{Drag \\times 256}$
+* Coasting in low gear (over-rev): $\\frac{V_{max}}{Drag \\times 256} + 1$ and a 1-tick blip at $\\frac{V_{max}}{Drag \\times 256}$ on subsequent downshifts
 
-* Coasting in neutral: $\\frac{V_{max}}{Drag \\times 256} \\times 6$
+* Coasting in neutral (engine running): $6$
 
-* Coasting off-road (in gear or neutral): $\\frac{V_{max}}{Drag \\times 256} \\times 16$
-
-* Braking: $\\frac{V_{max}}{Drag \\times 36}$
-
-* Braking off-road: $\\frac{V_{max}}{Drag \\times 36} \\times 3$
-
-Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop from $V_{max}$ while staying in top gear.
+* Coasting with engine stalled (low speed): $1$
 
 <table>
   <tr>
     <th rowspan="2">Car</th>
-    <th rowspan="2"><i>Drag</i></th>
-    <th colspan="3">Decel (mph/s)</th>
+    <th rowspan="2">Drag</th>
+    <th colspan="2">Deceleration (Whips/tick)</th>
     <th colspan="3">Vmax-0 (s)</th>
   </tr>
   <tr>
-    <th>Coast in gear</th>
-    <th>Coast in neutral</th>
-    <th>Brake in top gear</th>
-    <th>Coast in gear</th>
-    <th>Coast in neutral*</th>
-    <th>Brake in top gear</th>
+    <th>Correct gear</th>
+    <th>Over-rev</th>
+    <th>Correct gear</th>
+    <th>Over-rev</th>
+    <th>Neutral*</th>
   </tr>
-  <tr>
+ <tr>
     <td><b>Auto Ariel</b></td>
-    <td>5.7</td><td>4.7</td><td>28.2</td><td>33.5</td>
-    <td>40.5</td><td>6.8</td><td>5.7</td>
+    <td><b>5.7</b></td><td>0.392</td><td>1.392</td><td>40.5</td><td>11.4</td><td>2.6</td>
   </tr>
   <tr>
     <td><b>DeSilva</b></td>
-    <td>4.9</td><td>5.3</td><td>32.1</td><td>38.0</td>
-    <td>34.8</td><td>5.8</td><td>4.9</td>
+    <td><b>4.9</b></td><td>0.445</td><td>1.445</td><td>34.8</td><td>10.7</td><td>2.6</td>
   </tr>
   <tr>
     <td><b>Pulse</b></td>
-    <td>6.2</td><td>4.4</td><td>26.3</td><td>31.2</td>
-    <td>44.1</td><td>7.3</td><td>6.2</td>
+    <td><b>6.2</b></td><td>0.366</td><td>1.366</td><td>44.1</td><td>11.8</td><td>2.7</td>
   </tr>
   <tr>
     <td><b>Global</b></td>
-    <td>8.0</td><td>3.5</td><td>20.7</td><td>24.6</td>
-    <td>56.9</td><td>9.5</td><td>8.0</td>
+    <td><b>8.0</b></td><td>0.288</td><td>1.288</td><td>56.9</td><td>12.7</td><td>2.7</td>
   </tr>
   <tr>
     <td><b>Million Plus</b></td>
-    <td>6.6</td><td>4.0</td><td>24.0</td><td>28.4</td>
-    <td>46.9</td><td>7.8</td><td>6.6</td>
+    <td><b>6.6</b></td><td>0.333</td><td>1.333</td><td>46.9</td><td>11.7</td><td>2.6</td>
   </tr>
   <tr>
     <td><b>Mission</b></td>
-    <td>4.4</td><td>6.0</td><td>36.3</td><td>43.0</td>
-    <td>31.3</td><td>5.2</td><td>4.4</td>
+    <td><b>4.4</b></td><td>0.504</td><td>1.504</td><td>31.3</td><td>10.5</td><td>2.6</td>
   </tr>
   <tr>
     <td><b>Zizin</b></td>
-    <td>6.6</td><td>4.1</td><td>24.6</td><td>29.1</td>
-    <td>46.9</td><td>7.8</td><td>6.6</td>
+    <td><b>6.6</b></td><td>0.341</td><td>1.341</td><td>46.9</td><td>11.9</td><td>2.7</td>
   </tr>
   <tr>
     <td><b>Reise Wagon</b></td>
-    <td>9.7</td><td>2.9</td><td>17.7</td><td>20.9</td>
-    <td>69.0</td><td>11.5</td><td>9.7</td>
+    <td><b>9.7</b></td><td>0.245</td><td>1.245</td><td>69.0</td><td>13.6</td><td>2.8</td>
   </tr>
   <tr>
     <td><b>Godley PLC (MAYTE)</b></td>
-    <td>1.9</td><td>15.5</td><td>92.8</td><td>110.0</td>
-    <td>13.5</td><td>2.3</td><td>1.9</td>
+    <td><b>1.9</b></td><td>1.289</td><td>2.289</td><td>13.5</td><td>7.6</td><td>2.9</td>
   </tr>
   <tr>
     <td><b>Other cheat cars</b></td>
-    <td>2.9</td><td>10.1</td><td>60.8</td><td>72.1</td>
-    <td>20.6</td><td>3.4</td><td>2.9</td>
+    <td><b>2.9</b></td><td>0.845</td><td>1.845</td><td>20.6</td><td>9.4</td><td>2.9</td>
   </tr>
 </table>
 
-*Theoretical assuming engine doesn't cut out.
+*Assuming instant shift to neutral and no stall at low speeds.
+
+# Braking (WIP)
+
+Deceleration in Whips/tick:
+
+* Braking in correct gear: $\\frac{V_{max}}{Drag \\times 36}$
+
+Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop from $V_{max}$ while staying in top gear.
+
