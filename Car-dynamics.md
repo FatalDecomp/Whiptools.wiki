@@ -231,3 +231,5 @@ Note: $Drag$ = seconds taken to brake to a stop from $V_{max}$ while staying in 
     <td><b>2.9</b></td><td>6.000</td><td>6.000</td><td>2.9</td><td>2.9</td><td>2.9</td>
   </tr>
 </table>
+
+For optimal braking performance, the Global, Million Plus, Zizin and Reise Wagon should be shifted into neutral as quickly as possible. The Auto Ariel, DeSilva, Pulse and Mission can just be shifted into a lower gear.
