@@ -88,13 +88,13 @@ Advanced car set: multiply by 1.03.
 
 Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `ENGINES.C`:
 
-* Coasting in correct gear: $\\frac{V_{max}}{Drag \\times 256}$
+* Correct gear: $\\frac{V_{max}}{Drag \\times 256}$
 
-* Coasting in low gear (over-rev): $\\frac{V_{max}}{Drag \\times 256} + 1$ and a 1-tick blip at $\\frac{V_{max}}{Drag \\times 256}$ on subsequent downshifts
+* Low gear (over-rev): $\\frac{V_{max}}{Drag \\times 256} + 1$ and a 1-tick blip at $\\frac{V_{max}}{Drag \\times 256}$ on subsequent downshifts
 
-* Coasting in neutral (engine running): 6 except MAYTE which is instant
+* Neutral (engine running): 6 except MAYTE which is instant
 
-* Coasting with engine stalled (low speed): 1
+* Engine stalled (low speed): 1
 
 <table>
   <tr>
@@ -158,8 +158,76 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
 
 Deceleration in Whips/tick:
 
-* Braking in correct gear: $min \\{ \\frac{V_{max}}{Drag \\times 36}, 6 \\}$
+**All cars except MAYTE**
 
-* Braking in low gear (over-rev): 1 tick of $min \\{ \\frac{V_{max}}{Drag \\times 18}, 6 \\}$ followed by $min \\{ \\frac{V_{max}}{Drag \\times 18} + 1, 6 \\}$
+* Correct gear: $min \\{ \\frac{V_{max}}{Drag \\times 36}, 6 \\}$
 
-Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop from $V_{max}$ while staying in top gear.
+* Low gear (over-rev): 1 tick of $min \\{ \\frac{V_{max}}{Drag \\times 18}, 6 \\}$ on downshift followed by $min \\{ \\frac{V_{max}}{Drag \\times 18} + 1, 6 \\}$
+
+* Neutral: 6
+
+**Special MAYTE braking**
+
+* Correct gear: $\\frac{V_{max}}{Drag \\times 36}$
+
+* Low gear (over-rev): 1 tick of $\\frac{V_{max}}{Drag \\times 18}$ on downshift followed by $\\frac{V_{max}}{Drag \\times 18} + 1$
+
+* Neutral: Instant stop
+
+Note: $Drag$ = seconds taken to brake to a stop from $V_{max}$ while staying in top gear.
+
+<table>
+  <tr>
+    <th rowspan="2">Car</th>
+    <th rowspan="2"><i>Drag</i></th>
+    <th colspan="2">Deceleration (Whips/tick)</th>
+    <th colspan="3">Vmax-0 (s)</th>
+  </tr>
+  <tr>
+    <th>Correct gear</th>
+    <th>Over-rev</th>
+    <th>Correct gear</th>
+    <th>Over-rev</th>
+    <th>Neutral</th>
+  </tr>
+  <tr>
+    <td><b>Auto Ariel</b></td>
+    <td><b>5.7</b></td><td>2.788</td><td>6.000</td><td>5.7</td><td>2.6</td><td>2.6</td>
+  </tr>
+  <tr>
+    <td><b>DeSilva</b></td>
+    <td><b>4.9</b></td><td>3.168</td><td>6.000</td><td>4.9</td><td>2.6</td><td>2.6</td>
+  </tr>
+  <tr>
+    <td><b>Pulse</b></td>
+    <td><b>6.2</b></td><td>2.602</td><td>6.000</td><td>6.2</td><td>2.7</td><td>2.7</td>
+  </tr>
+  <tr>
+    <td><b>Global</b></td>
+    <td><b>8.0</b></td><td>2.047</td><td>5.094</td><td>8.0</td><td>3.2</td><td>2.7</td>
+  </tr>
+  <tr>
+    <td><b>Million Plus</b></td>
+    <td><b>6.6</b></td><td>2.370</td><td>5.741</td><td>6.6</td><td>2.7</td><td>2.6</td>
+  </tr>
+  <tr>
+    <td><b>Mission</b></td>
+    <td><b>4.4</b></td><td>3.583</td><td>6.000</td><td>4.4</td><td>2.6</td><td>2.6</td>
+  </tr>
+  <tr>
+    <td><b>Zizin</b></td>
+    <td><b>6.6</b></td><td>2.426</td><td>5.852</td><td>6.6</td><td>2.7</td><td>2.7</td>
+  </tr>
+  <tr>
+    <td><b>Reise Wagon</b></td>
+    <td><b>9.7</b></td><td>1.745</td><td>4.490</td><td>9.7</td><td>3.8</td><td>2.8</td>
+  </tr>
+  <tr>
+    <td><b>Godley PLC (MAYTE)</b></td>
+    <td><b>1.9</b></td><td>9.167</td><td>19.333</td><td>1.9</td><td>0.9</td><td>Instant</td>
+  </tr>
+  <tr>
+    <td><b>Other cheat cars</b></td>
+    <td><b>2.9</b></td><td>6.000</td><td>6.000</td><td>2.9</td><td>2.9</td><td>2.9</td>
+  </tr>
+</table>
