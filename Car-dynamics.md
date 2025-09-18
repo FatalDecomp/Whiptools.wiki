@@ -100,8 +100,8 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
   <tr>
     <th rowspan="2">Car</th>
     <th rowspan="2"><i>Drag</i></th>
-    <th colspan="2">Deceleration (Whips/tick)</th>
-    <th colspan="3">Vmax-0 (s)</th>
+    <th colspan="2">Coasting decel (Whips/tick)</th>
+    <th colspan="3">Coasting Vmax-0 (s)</th>
   </tr>
   <tr>
     <th>Correct gear</th>
@@ -180,8 +180,8 @@ Note: $Drag$ = seconds taken to brake to a stop from $V_{max}$ while staying in 
   <tr>
     <th rowspan="2">Car</th>
     <th rowspan="2"><i>Drag</i></th>
-    <th colspan="2">Deceleration (Whips/tick)</th>
-    <th colspan="3">Vmax-0 (s)</th>
+    <th colspan="2">Braking decel (Whips/tick)</th>
+    <th colspan="3">Braking Vmax-0 (s)</th>
   </tr>
   <tr>
     <th>Correct gear</th>
