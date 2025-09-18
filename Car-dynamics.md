@@ -92,7 +92,7 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
 
 * Coasting in low gear (over-rev): $\\frac{V_{max}}{Drag \\times 256} + 1$ and a 1-tick blip at $\\frac{V_{max}}{Drag \\times 256}$ on subsequent downshifts
 
-* Coasting in neutral (engine running): $6$
+* Coasting in neutral (engine running): $6$, except MAYTE which is instant
 
 * Coasting with engine stalled (low speed): $1$
 
@@ -144,7 +144,7 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
   </tr>
   <tr>
     <td><b>Godley PLC (MAYTE)</b></td>
-    <td><b>1.9</b></td><td>1.289</td><td>2.289</td><td>13.5</td><td>7.6</td><td>2.9</td>
+    <td><b>1.9</b></td><td>1.289</td><td>2.289</td><td>13.5</td><td>7.6</td><td>Instant</td>
   </tr>
   <tr>
     <td><b>Other cheat cars</b></td>
