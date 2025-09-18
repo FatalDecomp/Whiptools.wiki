@@ -99,7 +99,7 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
 <table>
   <tr>
     <th rowspan="2">Car</th>
-    <th rowspan="2">Drag</th>
+    <th rowspan="2"><i>Drag</i></th>
     <th colspan="2">Deceleration (Whips/tick)</th>
     <th colspan="3">Vmax-0 (s)</th>
   </tr>
@@ -154,11 +154,12 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
 
 *Assuming instant shift to neutral and no stall at low speeds.
 
-# Braking (WIP)
+# Braking
 
 Deceleration in Whips/tick:
 
-* Braking in correct gear: $\\frac{V_{max}}{Drag \\times 36}$
+* Braking in correct gear: $min \\{ \\frac{V_{max}}{Drag \\times 36}, 6 \\}$
+
+* Braking in low gear (over-rev): 1 tick of $min \\{ \\frac{V_{max}}{Drag \\times 18}, 6 \\}$ followed by $min \\{ \\frac{V_{max}}{Drag \\times 18} + 1, 6 \\}$
 
 Note: $Drag$ is equivalent to the number of seconds it takes to brake to a stop from $V_{max}$ while staying in top gear.
-
