@@ -84,7 +84,7 @@ Normal car set:
 
 Advanced car set: multiply by 1.03.
 
-## Coasting
+# Coasting
 
 Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `ENGINES.C`:
 
