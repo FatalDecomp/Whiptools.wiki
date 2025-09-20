@@ -113,45 +113,46 @@ Times are measured by the number of ticks taken to reach or exceed the target sp
   </tr>
   <tr>
     <td><b>Auto Ariel</b></td>
-    <td>2.83</td><td>4.64</td><td>10.03</td><td>6.53</td><td>9.31</td><td>13.94</td>
+    <td>4.00</td><td>6.94</td><td>15.81</td><td>7.86</td><td>11.25</td><td>16.33</td>
   </tr>
   <tr>
     <td><b>DeSilva</b></td>
-    <td>2.58</td><td>4.28</td><td>8.36</td><td>6.19</td><td>8.81</td><td>13.50</td>
+    <td>2.67</td><td>4.42</td><td>11.14</td><td>6.39</td><td>9.36</td><td>14.25</td>
   </tr>
   <tr>
     <td><b>Pulse</b></td>
-    <td>3.06</td><td>5.39</td><td>11.44</td><td>6.83</td><td>9.81</td><td>14.44</td>
+    <td>4.69</td><td>8.25</td><td>18.14</td><td>8.42</td><td>12.06</td><td>17.39</td>
   </tr>
   <tr>
     <td><b>Global</b></td>
-    <td>2.92</td><td>5.31</td><td>11.31</td><td>6.78</td><td>9.69</td><td>14.25</td>
+    <td>4.50</td><td>8.11</td><td>18.44</td><td>8.33</td><td>11.97</td><td>17.17</td>
   </tr>
   <tr>
     <td><b>Million Plus</b></td>
-    <td>3.33</td><td>5.92</td><td>11.64</td><td>7.19</td><td>10.28</td><td>15.03</td>
+    <td>5.14</td><td>9.08</td><td>18.22</td><td>8.83</td><td>12.69</td><td>18.14</td>
   </tr>
   <tr>
     <td><b>Mission</b></td>
-    <td>2.64</td><td>4.58</td><td>9.44</td><td>6.36</td><td>9.11</td><td>13.75</td>
+    <td>3.36</td><td>6.39</td><td>14.42</td><td>7.33</td><td>10.67</td><td>15.69</td>
   </tr>
   <tr>
     <td><b>Zizin</b></td>
-    <td>2.67</td><td>4.47</td><td>9.72</td><td>6.39</td><td>9.11</td><td>13.69</td>
+    <td>3.64</td><td>6.50</td><td>15.42</td><td>7.56</td><td>10.86</td><td>15.89</td>
   </tr>
   <tr>
     <td><b>Reise Wagon</b></td>
-    <td>4.06</td><td>6.64</td><td>12.94</td><td>7.83</td><td>10.78</td><td>15.28</td>
+    <td>6.22</td><td>10.11</td><td>21.53</td><td>9.86</td><td>13.61</td><td>18.81</td>
   </tr>
   <tr>
     <td><b>Godley PLC (MAYTE)</b></td>
-    <td>1.69</td><td>2.81</td><td>7.53</td><td>5.08</td><td>7.47</td><td>11.67</td>
+    <td>2.56</td><td>4.31</td><td>12.17</td><td>6.19</td><td>9.03</td><td>13.53</td>
   </tr>
   <tr>
     <td><b>Other cheat cars</b></td>
-    <td>2.58</td><td>4.28</td><td>9.31</td><td>6.19</td><td>8.78</td><td>12.97</td>
+    <td>2.75</td><td>4.47</td><td>12.33</td><td>6.39</td><td>9.22</td><td>13.72</td>
   </tr>
 </table>
+
 
 **Advanced car set**
 
