@@ -1,8 +1,8 @@
-Datamined from [ROLLER](https://github.com/FatalDecomp/ROLLER).
+Stats and formulas derived from [ROLLER](https://github.com/FatalDecomp/ROLLER).
 
 Game engine runs at 36 Hz (before any speed up cheats).
 
-# Speed unit conversion
+# Speed units
 
 `ENGINES.C` defines max speed constants for each gear for each car. `CAR.C` converts these into units used by the handling engine (`CONTROL.C`) and track files by multiplying them by 2.2 (let's call these "**Whips**").
 
@@ -82,6 +82,149 @@ Normal car set:
 </table>
 
 Advanced car set: multiply by 1.03.
+
+# Acceleration
+
+`ENGINES.C` defines power curves for each gear for each car as well as automatic shift points.
+
+Under normal conditions, acceleration is capped at 2 Whips/tick for all cars and both car sets except for MAYTE which is uncapped.
+
+See the [**Whiplash Engine Simulator**](https://github.com/ninjatobob/Whiptools/tree/master/EngineSimulator) for the full engine model.
+
+## Automatic shifting
+
+Times are measured by the number of ticks taken to reach or exceed the target speed.
+
+**Normal car set**
+
+<table>
+  <tr>
+    <th rowspan="2">Car</th>
+    <th colspan="3">Zero to (s)</th>
+    <th colspan="3">Drag (s)</th>
+  </tr>
+  <tr>
+    <th>60 mph</th>
+    <th>100 mph</th>
+    <th>Vmax</th>
+    <th><b>1/8 mi</b></th>
+    <th><b>1/4 mi</b></th>
+    <th><b>1/2 mi</b></th>
+  </tr>
+  <tr>
+    <td><b>Auto Ariel</b></td>
+    <td>2.83</td><td>4.64</td><td>10.03</td><td>6.53</td><td>9.31</td><td>13.94</td>
+  </tr>
+  <tr>
+    <td><b>DeSilva</b></td>
+    <td>2.58</td><td>4.28</td><td>8.36</td><td>6.19</td><td>8.81</td><td>13.50</td>
+  </tr>
+  <tr>
+    <td><b>Pulse</b></td>
+    <td>3.06</td><td>5.39</td><td>11.44</td><td>6.83</td><td>9.81</td><td>14.44</td>
+  </tr>
+  <tr>
+    <td><b>Global</b></td>
+    <td>2.92</td><td>5.31</td><td>11.31</td><td>6.78</td><td>9.69</td><td>14.25</td>
+  </tr>
+  <tr>
+    <td><b>Million Plus</b></td>
+    <td>3.33</td><td>5.92</td><td>11.64</td><td>7.19</td><td>10.28</td><td>15.03</td>
+  </tr>
+  <tr>
+    <td><b>Mission</b></td>
+    <td>2.64</td><td>4.58</td><td>9.44</td><td>6.36</td><td>9.11</td><td>13.75</td>
+  </tr>
+  <tr>
+    <td><b>Zizin</b></td>
+    <td>2.67</td><td>4.47</td><td>9.72</td><td>6.39</td><td>9.11</td><td>13.69</td>
+  </tr>
+  <tr>
+    <td><b>Reise Wagon</b></td>
+    <td>4.06</td><td>6.64</td><td>12.94</td><td>7.83</td><td>10.78</td><td>15.28</td>
+  </tr>
+  <tr>
+    <td><b>Godley PLC (MAYTE)</b></td>
+    <td>1.69</td><td>2.81</td><td>7.53</td><td>5.08</td><td>7.47</td><td>11.67</td>
+  </tr>
+  <tr>
+    <td><b>Other cheat cars</b></td>
+    <td>2.58</td><td>4.28</td><td>9.31</td><td>6.19</td><td>8.78</td><td>12.97</td>
+  </tr>
+</table>
+
+**Advanced car set**
+
+<table>
+  <tr>
+    <th rowspan="2">Car</th>
+    <th colspan="3">Zero to (s)</th>
+    <th colspan="3">Drag (s)</th>
+  </tr>
+  <tr>
+    <th>60 mph</th>
+    <th>100 mph</th>
+    <th>Vmax</th>
+    <th><b>1/8 mi</b></th>
+    <th><b>1/4 mi</b></th>
+    <th><b>1/2 mi</b></th>
+  </tr>
+  <tr>
+    <td><b>Auto Ariel</b></td>
+    <td>2.83</td><td>4.64</td><td>10.03</td><td>6.53</td><td>9.31</td><td>13.94</td>
+  </tr>
+  <tr>
+    <td><b>DeSilva</b></td>
+    <td>2.58</td><td>4.28</td><td>8.36</td><td>6.19</td><td>8.81</td><td>13.50</td>
+  </tr>
+  <tr>
+    <td><b>Pulse</b></td>
+    <td>3.06</td><td>5.39</td><td>11.44</td><td>6.83</td><td>9.81</td><td>14.44</td>
+  </tr>
+  <tr>
+    <td><b>Global</b></td>
+    <td>2.92</td><td>5.31</td><td>11.31</td><td>6.78</td><td>9.69</td><td>14.25</td>
+  </tr>
+  <tr>
+    <td><b>Million Plus</b></td>
+    <td>3.33</td><td>5.92</td><td>11.64</td><td>7.19</td><td>10.28</td><td>15.03</td>
+  </tr>
+  <tr>
+    <td><b>Mission</b></td>
+    <td>2.64</td><td>4.58</td><td>9.44</td><td>6.36</td><td>9.11</td><td>13.75</td>
+  </tr>
+  <tr>
+    <td><b>Zizin</b></td>
+    <td>2.67</td><td>4.47</td><td>9.72</td><td>6.39</td><td>9.11</td><td>13.69</td>
+  </tr>
+  <tr>
+    <td><b>Reise Wagon</b></td>
+    <td>4.06</td><td>6.64</td><td>12.94</td><td>7.83</td><td>10.78</td><td>15.28</td>
+  </tr>
+  <tr>
+    <td><b>Godley PLC (MAYTE)</b></td>
+    <td>1.69</td><td>2.81</td><td>7.53</td><td>5.08</td><td>7.47</td><td>11.67</td>
+  </tr>
+  <tr>
+    <td><b>Other cheat cars</b></td>
+    <td>2.58</td><td>4.28</td><td>9.31</td><td>6.19</td><td>8.78</td><td>12.97</td>
+  </tr>
+</table>
+
+## Optimal shifting
+
+The automatic shift points for each car are set at around 90% of maximum RPM.
+
+The Whiplash Engine Simulator contains preset manual shift points (generally around 50% to 60% of maximum RPM) which improve acceleration performance but may not be globally optimal. The difference is most notable for cars with slower acceleration as demonstrated by the following example.
+
+**Automatic shifting** (Reise Wagon, normal car set)
+
+
+
+**"Optimal" shifting** (Reise Wagon, normal car set)
+
+
+This is an improvement of 3.06s for 0-V<sub>max</sub> and 1.78s in the standing half mile.
 
 # Coasting
 
