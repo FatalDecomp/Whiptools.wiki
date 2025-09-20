@@ -6,11 +6,11 @@
 
 * [**File formats**](https://github.com/ninjatobob/Whiptools/wiki/File-formats): Information on wave, MIDI, bitmap, palette and track files.
 
-* [**Game version info**](https://github.com/FatalDecomp/Whiptools/wiki/Game-version-info): Detailed comparison of _Fatal Racing/Whiplash_ releases.
+* [**Game version info**](https://github.com/ninjatobob/Whiptools/wiki/Game-version-info): Detailed comparison of _Fatal Racing/Whiplash_ releases.
 
-* [**Car dynamics**](https://github.com/FatalDecomp/Whiptools/wiki/Car-dynamics)
+* [**Car dynamics**](https://github.com/ninjatobob/Whiptools/wiki/Car-dynamics): Information on speed units and car performance including the [Whiplash Engine Simulator](https://github.com/ninjatobob/Whiptools/tree/master/EngineSimulator).
 
-* [**Other stuff**](https://github.com/FatalDecomp/Whiptools/wiki/Other-stuff)
+* [**Other stuff**](https://github.com/ninjatobob/Whiptools/wiki/Other-stuff)
 
 ### Resources
 
