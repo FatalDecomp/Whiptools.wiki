@@ -14,7 +14,7 @@ Game engine runs at 36 Hz (before any speed up cheats).
 
 Note: 1 mph = 1.875 km/h in the Whiplashverse.
 
-# Max speeds in each gear
+# Max speed in each gear
 
 Normal car set:
 <table>
