@@ -197,26 +197,26 @@ Note: Whiplash has feature parity with Fatal Racing V2.0.
 ## Fatal Racing Non-Playable Demo
 Also contains some 320x200 .BM files.
 
-![Non-Playable Demo](https://github.com/FatalDecomp/Whiptools/blob/b3c94153175307d44d5df61e20237e7f0cccc3ff/media/npdemo1.png)
+![Non-Playable Demo](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/npdemo1.png)
 
-![Non-Playable Demo](https://github.com/FatalDecomp/Whiptools/blob/b3c94153175307d44d5df61e20237e7f0cccc3ff/media/npdemo2.png)
+![Non-Playable Demo](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/npdemo2.png)
 ## Fatal Racing Playable Demo and Beta
-![COPYSCRN.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/COPYSCRN.png)
+![COPYSCRN.BM](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/COPYSCRN.png)
 
-![FATAL64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/FATAL64.png)
+![FATAL64.BM](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/FATAL64.png)
 
-![DEMO64.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/DEMO64.png)
+![DEMO64.BM](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/DEMO64.png)
 ## Whiplash Demo
-![WHIPTIT.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPTIT.png)
+![WHIPTIT.BM](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/WHIPTIT.png)
 
-![WHIPENDA.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDA.png)
+![WHIPENDA.BM](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/WHIPENDA.png)
 
-![WHIPENDB.BM](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIPENDB.png)
+![WHIPENDB.BM](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/WHIPENDB.png)
 ## Whiplash 1.2 Patch
 `WHIP.EXE` run with `-X` modifier to disable SVGA mode completely. Note the 200% screen size.
 
-![WHIP -X](https://github.com/FatalDecomp/Whiptools/blob/cd29b44723231f6823a7eaac613aa9c1b67489f3/media/WHIP-X.png)
+![WHIP -X](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/WHIP-X.png)
 ## Windows Installer
-![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/6680b5b93479a97fe1667d1837cb91941ac2fa03/media/whipinstall1.png)
+![autorun.exe](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/whipinstall1.png)
 
-![autorun.exe](https://github.com/FatalDecomp/Whiptools/blob/6680b5b93479a97fe1667d1837cb91941ac2fa03/media/whipinstall2.png)
+![autorun.exe](https://raw.githubusercontent.com/ninjatobob/Whiptools/refs/heads/master/media/whipinstall2.png)
