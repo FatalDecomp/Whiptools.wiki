@@ -21,7 +21,7 @@ Normal car set:
     <tr>
       <th rowspan="2">Car</th>
       <th colspan="6">Max speed constant for each gear</th>
-      <th colspan="3">Vmax</th>
+      <th colspan="3">V<sub>max</sub></th>
     </tr>
     <tr>
       <th>1</th>
@@ -106,7 +106,7 @@ Times are measured by the number of ticks taken to reach or exceed the target sp
   <tr>
     <th>60 mph</th>
     <th>100 mph</th>
-    <th>Vmax</th>
+    <th>V<sub>max</sub></th>
     <th><b>1/8 mi</b></th>
     <th><b>1/4 mi</b></th>
     <th><b>1/2 mi</b></th>
@@ -164,7 +164,7 @@ Times are measured by the number of ticks taken to reach or exceed the target sp
   <tr>
     <th>60 mph</th>
     <th>100 mph</th>
-    <th>Vmax</th>
+    <th>V<sub>max</sub></th>
     <th><b>1/8 mi</b></th>
     <th><b>1/4 mi</b></th>
     <th><b>1/2 mi</b></th>
@@ -219,12 +219,23 @@ The Whiplash Engine Simulator contains preset manual shift points (generally aro
 
 **Automatic shifting** (Reise Wagon, normal car set)
 
-
+![Automatic shifting](https://raw.githubusercontent.com/FatalDecomp/Whiptools/refs/heads/master/EngineSimulator/reise-normal-automatic-accel.png)
 
 **"Optimal" shifting** (Reise Wagon, normal car set)
 
+![Optimal shifting](https://raw.githubusercontent.com/FatalDecomp/Whiptools/refs/heads/master/EngineSimulator/reise-normal-manual-accel.png)
 
 This is an improvement of 3.06s for 0-V<sub>max</sub> and 1.78s in the standing half mile.
+
+## Race start
+
+Yes it's rigged. AI cars receive an additional acceleration boost for the first 20 seconds of a race. This is defined as a faster increase of power units per tick, depending on track position:
+
+* Normal car set: 2 for 1st place down to 1 for 16th place, compared to 1 under normal conditions.
+
+* Advanced car set: 3 for 1st place down to 1.5 for 16th place, compared to 1.5 under normal conditions.
+
+In practice, most AI cars will hit the acceleration cap (2 Whips/tick) at the start of a race.
 
 # Coasting
 
@@ -243,7 +254,7 @@ Deceleration in Whips/tick based on each car's $Drag$ coefficient defined in `EN
     <th rowspan="2">Car</th>
     <th rowspan="2"><i>Drag</i></th>
     <th colspan="2">Coasting decel (Whips/tick)</th>
-    <th colspan="3">Coasting Vmax-0 (s)</th>
+    <th colspan="3">Coasting V<sub>max</sub>-0 (s)</th>
   </tr>
   <tr>
     <th>Correct gear</th>
@@ -323,7 +334,7 @@ Note: $Drag$ = seconds taken to brake to a stop from $V_{max}$ while staying in 
     <th rowspan="2">Car</th>
     <th rowspan="2"><i>Drag</i></th>
     <th colspan="2">Braking decel (Whips/tick)</th>
-    <th colspan="3">Braking Vmax-0 (s)</th>
+    <th colspan="3">Braking V<sub>max</sub>-0 (s)</th>
   </tr>
   <tr>
     <th>Correct gear</th>
