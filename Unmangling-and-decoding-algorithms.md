@@ -6,7 +6,13 @@ No obfuscation is used in the _Fatal Racing_ demo or beta.
 
 # File unmangling
 
-The Whiptools unmangler is adapted from [this implementation](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core).
+The Whiptools unmangler is adapted from [this gist](https://gist.github.com/samunders-core/1acaadc064f203e4f2ab769c7dfabeda) by [@samunders-core](https://github.com/samunders-core).
+
+## Original implementation
+
+The original unmangler (`UNMANGLE.C`) is part of the _Actua Soccer/UEFA Euro 96 England_ source code which was accidentally distributed on the [cover disc](https://archive.org/details/Joystick_Magazine_-_Numero_CD_071_-_Mai_1996) of issue 71 (May 1996) of French computer magazine _Joystick_. The source code was later made available on the [Gremlin Archive](https://www.gremlinarchive.com/index.php/2017/03/08/actua-soccer-source-code/) under a CC BY-NC-ND 4.0 licence.
+
+Note that `UNMANGLE.C` ignores the 4-byte header containing the unmangled file length and instead terminates the output when a zero control byte is found. However, the header is used by `SOUND.C` in _Fatal Racing/Whiplash_ (`loadfile` and `getcompactedfilelength`).
 
 ## Mangled file specification
 
@@ -88,12 +94,6 @@ Clone multiple bytes from an earlier position in output, with offset and length 
 Clone multiple bytes from an earlier position in output, with offset and length from the next 2 input bytes.
 * **Offset:** `((control & 0x1F) << 8) + nextByte1 + 3` (3 to 8194 bytes).
 * **Length:** `nextByte2 + 5` (5 to 260 bytes).
-
-## Original unmangler implementation
-
-The _Actua Soccer/UEFA Euro 96 England_ source code was accidentally distributed on the [cover disc](https://archive.org/details/Joystick_Magazine_-_Numero_CD_071_-_Mai_1996) of issue 71 (May 1996) of French computer magazine _Joystick_, including the original unmangler implementation (`UNMANGLE.C`). The source code was later made available on the [Gremlin Archive](https://www.gremlinarchive.com/index.php/2017/03/08/actua-soccer-source-code/) under a CC BY-NC-ND 4.0 licence.
-
-Note that `UNMANGLE.C` ignores the 4-byte header containing the unmangled file length and instead terminates the output when a zero control byte is found. However, the header is used by `SOUND.C` in _Fatal Racing/Whiplash_ (`loadfile` and `getcompactedfilelength`).
 
 # File decoding
 
