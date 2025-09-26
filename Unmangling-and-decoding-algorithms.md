@@ -95,6 +95,40 @@ Clone multiple bytes from an earlier position in output, with offset and length 
 * **Offset:** `((control & 0x1F) << 8) + nextByte1 + 3` (3 to 8194 bytes).
 * **Length:** `nextByte2 + 5` (5 to 260 bytes).
 
+## Mangler compression efficiency
+
+The Whiptools mangler achieves a ~0.2% better compression ratio overall than the original mangled files from the US release of _Whiplash_ (282 files):
+
+<table>
+  <tr>
+    <th>Mangler</th>
+    <th>Total file size (bytes)</th>
+    <th>Compression ratio</th>
+  </tr>
+  <tr>
+    <td><b>Whiptools 1.4.5</b></td>
+    <td><b>13,454,194</b></td>
+    <td><b>40.90%</b></td>
+  </tr>
+  <tr>
+    <td>Original mangled files</td>
+    <td>13,521,972</td>
+    <td>41.11%</td>
+  </tr>
+  <tr>
+    <td>Whiptools 1.3.1</td>
+    <td>15,855,211</td>
+    <td>48.20%</td>
+  </tr>
+  <tr>
+    <td><i>Unmangled</i></td>
+    <td><i>32,892,331</i></td>
+    <td><i>100.00%</i></td>
+  </tr>
+</table>
+
+Similar results are achieved using the English and Brazilian Portuguese installations of _Fatal Racing_ (276 files each).
+
 # File decoding
 
 Encoding is applied to **.KC files** (cheat audio activated by TOPTUNES), `FATAL.INI` (configuration file) and `PASSWORD.INI` (cheat names). To decode these, apply a bitwise XOR against the Fibonacci-like sequence $a_n = a_{n-1} + a_{n-2}$ with the first byte XORed against $a_2$, defined by the following initial constants:
