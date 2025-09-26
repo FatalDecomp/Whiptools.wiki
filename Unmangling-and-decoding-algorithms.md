@@ -97,7 +97,7 @@ Clone multiple bytes from an earlier position in output, with offset and length 
 
 ## Mangler compression efficiency
 
-The Whiptools mangler achieves a ~0.2% better compression ratio overall than the original mangled files from the US release of _Whiplash_ (282 files):
+The Whiptools mangler achieves a ~0.2% better overall compression ratio than the original mangled files from the US release of _Whiplash_ (282 files):
 
 <table>
   <tr>
