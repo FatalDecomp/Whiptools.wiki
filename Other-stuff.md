@@ -5,7 +5,7 @@
 <table>
   <tr>
     <th>Audio</th>
-    <th><i>WorldSpeed</i></th>
+    <th><i>Whips</i></th>
     <th>mph</th>
     <th>km/h</th>
   </tr>
@@ -28,7 +28,7 @@
 <table>
   <tr>
     <th>Audio</th>
-    <th><i>WorldSpeed</i></th>
+    <th><i>Whips</i></th>
     <th>mph</th>
     <th>km/h</th>
   </tr>
