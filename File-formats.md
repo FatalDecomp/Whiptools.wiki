@@ -39,5 +39,5 @@ Plaintext files containing length, geometry, signs, stunts, textures and race in
 
 Track file resources:
 
-* [Detailed specification of track file structure](https://wiki.get-good.net/index.php?title=Modding_Whiplash/Fatal_Racing#TRK_file_structure)
+* [Detailed specification of track file structure](https://www.get-good.net/index.php/Modding_Whiplash/Fatal_Racing#Track_(TRK)_files)
 * [Track editor](https://github.com/Zizin13/RollerTrackEditor) by [@Zizin13](https://github.com/Zizin13/)
